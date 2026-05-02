@@ -1,0 +1,4 @@
+# Default `pip install torch` is often CPU-only. For NVIDIA GPU, uninstall torch then install from:
+# https://pytorch.org/get-started/locally/ (example: pip install torch --index-url https://download.pytorch.org/whl/cu124)
+torch
+numpy
